@@ -4,6 +4,8 @@ a data analysis project that investigates the relationship between riding behavi
 
 ride statistics are extracted from screenshots using ocr, enriched with historical weather data, and analyzed through exploratory visualizations and a linear regression model.
 
+![Dashboard](project_screenshots/Figure%2044.png)
+
 ## features
 
 - ocr-based ride data extraction
